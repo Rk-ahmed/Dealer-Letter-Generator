@@ -1,0 +1,17 @@
+# Virtual Environment
+.venv/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+
+# VS Code Settings
+.vscode/
+
+# Generated Files
+output/*.docx
+output/*.pdf
+
+# OS Files
+.DS_Store
+Thumbs.db
